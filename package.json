@@ -1,0 +1,19 @@
+{
+  "name": "bishnoi-lens",
+  "version": "1.0.0",
+  "description": "Bishnoi Lens: shared OCR service for Bishnoi One apps (Getmeds Hub, Bishnoi One): TrulyFreeOCR + Tesseract behind an HTTP API, with per-company isolation and form-field extraction.",
+  "private": true,
+  "license": "UNLICENSED",
+  "main": "src/server.js",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/extract.test.js",
+    "hash-key": "node src/hashKey.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^4.21.2",
+    "multer": "^2.0.2"
+  }
+}
